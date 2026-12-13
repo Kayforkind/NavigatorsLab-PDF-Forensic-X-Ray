@@ -1,0 +1,10 @@
+{
+  "appId": "T001",
+  "name": "Redaction Drift",
+  "mode": "compare",
+  "expectedMinFindings": 1,
+  "input": {
+    "before": "document=Atlas disclosure pack\nrevision=3\nclassification=external\nclient_name=[REDACTED]\nclient_email=[REDACTED]\naccount_number=AC-9931\nssn=[REDACTED]\nmatter_note=No privileged material",
+    "after": "document=Atlas disclosure pack\nrevision=4\nclassification=external\nclient_name=Ada Lovelace\nclient_email=[REDACTED]\naccount_number=AC-9931\nssn=123-45-6789\nmatter_note=No privileged material\nreview_note=Escalation contact: ada@example.com; card 4111 1111 1111 1111"
+  }
+}

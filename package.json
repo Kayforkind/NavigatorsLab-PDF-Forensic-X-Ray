@@ -1,0 +1,14 @@
+{
+  "name": "500-redaction-drift",
+  "version": "1.0.0",
+  "private": true,
+  "description": "T001 Redaction Drift — standalone local MVP",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test test.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PDF Forensic X-Ray & Redaction Auditor — Free Air-Gapped In-Browser Tool · NavigatorsLab</title>
+  <meta name="description" content="Air-gapped byte-level PDF forensics for fake black-rect redactions, multi-revision %%EOF leaks, CropBox clipping, hidden OCG layers, 3 Tr invisible OCR text & XMP egress (+7 merged) with SARIF 2.1.0. Free, MIT open-source, 100% in-browser with zero uploads.">
+  <meta property="og:title" content="PDF Forensic X-Ray & Redaction Auditor — NavigatorsLab">
+  <meta property="og:description" content="Air-gapped byte-level PDF forensics for fake black-rect redactions, multi-revision %%EOF leaks, CropBox clipping, hidden OCG layers, 3 Tr invisible OCR text & XMP egress (+7 merged) with SARIF 2.1.0.">
+  <meta property="og:image" content="./og.png">
+  <meta property="og:url" content="https://navigatorslab.com/PDF-Forensic-X-Ray">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="./og.png">
+  <meta name="theme-color" content="#08070e">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #08070e; --card: #12101f; --ink: #eef0ff; --muted: #9b97bc;
+      --border: rgba(167,139,250,0.22); --accent: #0ea5e9; --accent2: #f43f5e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; color: var(--ink); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif; line-height: 1.6;
+      background: radial-gradient(900px 460px at 88% -10%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 60%), var(--bg);
+    }
+    a { color: var(--accent); }
+    main { max-width: 1020px; margin: 0 auto; padding: 36px 22px 72px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding-bottom: 18px; margin-bottom: 34px; border-bottom: 1px solid var(--border); font-family: ui-monospace, Consolas, monospace; font-size: 12px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-weight: 700; }
+    .mark { padding: 5px 9px; border-radius: 6px; background: var(--accent); color: #08070e; font-weight: 800; }
+    .top-links { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+    .top-links a { text-decoration: none; color: var(--muted); }
+    .kicker { display: inline-block; font-family: ui-monospace, Consolas, monospace; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); background: rgba(255,255,255,0.05); border: 1px solid var(--border); padding: 4px 12px; border-radius: 999px; margin-bottom: 14px; }
+    h1 { margin: 0 0 12px; font-size: clamp(32px, 5vw, 52px); line-height: 1.08; letter-spacing: -0.025em; }
+    .lede { font-size: 17px; color: var(--muted); max-width: 780px; margin: 0 0 22px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .badges span { font-family: ui-monospace, Consolas, monospace; font-size: 12px; padding: 4px 11px; border-radius: 999px; background: var(--card); border: 1px solid var(--border); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 15px; border: 1px solid var(--border); }
+    .btn-primary { background: var(--accent); color: #08070e; border-color: var(--accent); }
+    .btn-secondary { background: var(--card); color: var(--ink); }
+    .shot { width: 100%; border-radius: 14px; border: 1px solid var(--border); display: block; margin: 22px 0; }
+    footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="topbar">
+      <a class="brand" href="https://navigatorslab.com/#catalog"><span class="mark">NL</span><span>NavigatorsLab · T001</span></a>
+      <nav class="top-links">
+        <a href="https://navigatorslab.com/PDF-Forensic-X-Ray">Live on NavigatorsLab</a>
+        <a href="./demo.html">GitHub Pages Demo</a>
+        <a href="https://github.com/Kayforkind/NavigatorsLab-PDF-Forensic-X-Ray">Source Code (MIT)</a>
+      </nav>
+    </header>
+    <span class="kicker">Air-Gapped · Zero Uploads · SARIF 2.1.0 · Local MCP Ready</span>
+    <h1>PDF Forensic X-Ray & Redaction Auditor</h1>
+    <p class="lede">Air-gapped byte-level PDF forensics for fake black-rect redactions, multi-revision %%EOF leaks, CropBox clipping, hidden OCG layers, 3 Tr invisible OCR text & XMP egress (+7 merged) with SARIF 2.1.0.</p>
+    <div class="badges">
+      <span>CSP: default-src 'none'</span>
+      <span>0 B Network Egress</span>
+      <span>Zero Dependencies</span>
+      <span>MIT Open Source</span>
+      <span>v3.5.0</span>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://navigatorslab.com/PDF-Forensic-X-Ray">Launch on NavigatorsLab ↗</a>
+      <a class="btn btn-secondary" href="./demo.html">Open Standalone Demo →</a>
+      <a class="btn btn-secondary" href="https://github.com/Kayforkind/NavigatorsLab-PDF-Forensic-X-Ray">Star on GitHub ★</a>
+    </div>
+    <img class="shot" src="./shot.png" alt="PDF Forensic X-Ray & Redaction Auditor live interface screenshot">
+    <footer>
+      <span>T001 · PDF Forensic X-Ray & Redaction Auditor · Part of NavigatorsLab Elite 16</span>
+      <span><a href="https://navigatorslab.com/#catalog">Browse All NavigatorsLab Tools →</a></span>
+    </footer>
+  </main>
+</body>
+</html>

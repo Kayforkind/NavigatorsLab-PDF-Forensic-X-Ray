@@ -1,0 +1,8 @@
+pdf
+pdf-security
+redaction
+forensics
+privacy
+sarif
+local-first
+zero-upload
